@@ -1,0 +1,21 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --font-sans: "DM Sans", sans-serif;
+    --font-mono: "DM Mono", monospace;
+  }
+}
+
+@keyframes pulse-ring {
+  0% { transform: scale(1); opacity: 1; }
+  50% { transform: scale(1.05); opacity: 0.7; }
+  100% { transform: scale(1); opacity: 1; }
+}
+
+.countdown-urgent { animation: pulse-ring 1s ease-in-out infinite; }
+.badge-in-stock { @apply bg-emerald-50 text-emerald-700 border border-emerald-200; }
+.badge-low-stock { @apply bg-amber-50 text-amber-700 border border-amber-200; }
+.badge-out-of-stock { @apply bg-red-50 text-red-700 border border-red-200; }
